@@ -28,6 +28,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
                                   Tấm bìa vuông 24 cm, cắt tối ưu x = 4 cm,
                                   Vmax = 1.024 cm³. Ứng dụng đạo hàm.
+  do-dong-deu-san-pham/
+    index.html                    Bài 06 — Cùng trung bình 500 g, dây chuyền nào đồng đều hơn? (Toán 12)
+                                  Hai mẫu đều trung bình 500 g; phương sai A = 70+8k g², B = 200 g²;
+                                  đổi chiều ở k = 17. Thanh trượt k = 0..30.
+    poster.png                    Poster Bài 06 (1122×1402, dùng cho xem trước khi chia sẻ)
 ```
 
 Mỗi thí nghiệm là một file HTML độc lập: không cần Internet sau khi tải về,
