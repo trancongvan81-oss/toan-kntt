@@ -16,6 +16,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
     index.html                    Bài 04 — Đo khoảng cách mà không cần đến đích (Toán 10)
                                   AB = 60 m, góc A = 60°, góc B = 45°, AC ≈ 43,9 m.
                                   Định lí sin. Đo khoảng cách gián tiếp.
+  toi-uu-san-pham-hoi-cho/
+    index.html                    Bài 07 — Làm nhiều hơn có chắc thu được nhiều hơn? (Toán 10)
+                                  A: 2 bìa/1 m/30.000đ; B: 1 bìa/2 m/40.000đ; 24 bìa, 30 m.
+                                  Tối ưu (6 A, 12 B), lãi 660.000đ; ngưỡng lợi nhuận B b = 15 và 60.
+    poster.png                    Poster Bài 07 (1199×1312, dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
   can-cau/
     index.html                    Bài 05 — Cần cẩu quay, điều gì không đổi? (Toán 11)
