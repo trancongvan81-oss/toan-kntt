@@ -28,6 +28,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   AB ∥ (P) ở mọi hướng quay; hạ xuống 0 m thì AB ⊂ (P).
                                   Ảnh thật cần cẩu nhúng trong trang + anh-can-cau.jpg (ảnh bìa).
     anh-can-cau.jpg               Ảnh bìa cần cẩu (1200×630, dùng cho xem trước khi chia sẻ)
+  gioi-han-chi-phi-in-so/
+    index.html                    Bài 08 — Càng làm nhiều, chi phí càng rẻ – nhưng rẻ đến mức nào? (Toán 11)
+                                  Cố định 600.000đ, 12.000đ/cuốn; A(x) = 12.000 + 600.000/x;
+                                  A(50) = 24.000đ, A(200) = 15.000đ, giới hạn 12.000đ, ≥ 600 cuốn.
+    poster.png                    Poster Bài 08 (1536×1024, dùng cho xem trước khi chia sẻ)
 12/
   hop/
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
