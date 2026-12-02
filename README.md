@@ -48,6 +48,7 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   An và Bình cùng trung bình 7,5; phương sai An = 1,1, Bình = 2,4;
                                   độ lệch chuẩn 1,05 và 1,55; trung vị cùng 7,5.
                                   Thanh trượt k = -2..5 chuyển cặp bài đối xứng, trung bình không đổi.
+    poster.png                    Poster Bài 09 (1536×1024, dùng cho xem trước khi chia sẻ)
 ```
 
 Mỗi thí nghiệm là một file HTML độc lập: không cần Internet sau khi tải về,
