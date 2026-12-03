@@ -21,6 +21,12 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   A: 2 bìa/1 m/30.000đ; B: 1 bìa/2 m/40.000đ; 24 bìa, 30 m.
                                   Tối ưu (6 A, 12 B), lãi 660.000đ; ngưỡng lợi nhuận B b = 15 và 60.
     poster.png                    Poster Bài 07 (1199×1312, dùng cho xem trước khi chia sẻ)
+  cong-parabol/
+    index.html                    Bài 10 — Xe thấp hơn cổng, tại sao vẫn có thể không đi qua được? (Toán 10)
+                                  Cổng parabol rộng 6 m, cao 4,5 m; xe rộng 3 m, cao 3,5 m.
+                                  f(1,5) = 3,375 m < 3,5 m nên không lọt; rộng tối đa 2√2 ≈ 2,83 m;
+                                  lệch phải 20 cm thì mép phải chỉ còn 3,055 m.
+    poster.png                    Poster Bài 10 (1536×1024, dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
   can-cau/
     index.html                    Bài 05 — Cần cẩu quay, điều gì không đổi? (Toán 11)
