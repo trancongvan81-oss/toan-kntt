@@ -12,6 +12,10 @@ Trang chủ: https://trancongvan81-oss.github.io/toan-kntt/
 ```
 index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
 10/                               Thí nghiệm Toán 10
+  doc-sach-trung-vi/
+    index.html                    Bài 01 — Trung bình và trung vị (Toán 10)
+                                  5 HS đọc 1, 2, 2, 3, 22 cuốn; trung bình 6, trung vị 2.
+                                  Trung vị mô tả mức đọc điển hình tốt hơn.
   do-khoang-cach/
     index.html                    Bài 04 — Đo khoảng cách mà không cần đến đích (Toán 10)
                                   AB = 60 m, góc A = 60°, góc B = 45°, AC ≈ 43,9 m.
@@ -28,6 +32,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   lệch phải 20 cm thì mép phải chỉ còn 3,055 m.
     poster.png                    Poster Bài 10 (1536×1024, dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
+  cap-so-nhan-30-ngay/
+    index.html                    Bài 02 — Chọn thu nhập trong 30 ngày (Toán 11)
+                                  A: 10 triệu/ngày × 30 = 300.000.000đ;
+                                  B: 1.000đ ngày đầu gấp đôi, tổng 30 ngày 1.073.741.823.000đ;
+                                  B vượt A lần đầu ngày 18.
   can-cau/
     index.html                    Bài 05 — Cần cẩu quay, điều gì không đổi? (Toán 11)
                                   Cần AB = 12 m, nằm ngang ở độ cao 8 m.
@@ -44,6 +53,8 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
                                   Tấm bìa vuông 24 cm, cắt tối ưu x = 4 cm,
                                   Vmax = 1.024 cm³. Ứng dụng đạo hàm.
+                                  Bản V3 (03/12/2026): đủ 6 khâu, khóa lời giải,
+                                  chấm chấp nhận "1.024"/"1,024"; thay bản cũ.
   do-dong-deu-san-pham/
     index.html                    Bài 06 — Cùng trung bình 500 g, dây chuyền nào đồng đều hơn? (Toán 12)
                                   Hai mẫu đều trung bình 500 g; phương sai A = 70+8k g², B = 200 g²;
