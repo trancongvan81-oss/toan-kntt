@@ -48,6 +48,12 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   Cố định 600.000đ, 12.000đ/cuốn; A(x) = 12.000 + 600.000/x;
                                   A(50) = 24.000đ, A(200) = 15.000đ, giới hạn 12.000đ, ≥ 600 cuốn.
     poster.png                    Poster Bài 08 (1536×1024, dùng cho xem trước khi chia sẻ)
+  bieu-gia-lien-tuc/
+    index.html                    Bài 11 — Đi thêm 1 mét, tại sao phải trả thêm hàng chục nghìn đồng? (Toán 11)
+                                  Ngưỡng 5 km, phí 30.000đ; A(5,001) = 40.008đ, B(5,001) = 30.008đ;
+                                  A gián đoạn tại 5, B liên tục; đơn giá liên tục 6.000đ/km.
+                                  Bản FIX1 (04/12/2026): marker đồ thị phân biệt được ở mọi trạng thái.
+    poster.png                    Poster Bài 11 (1536×1024, dùng cho xem trước khi chia sẻ)
 12/
   hop/
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
