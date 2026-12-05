@@ -72,6 +72,12 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   độ lệch chuẩn 1,05 và 1,55; trung vị cùng 7,5.
                                   Thanh trượt k = -2..5 chuyển cặp bài đối xứng, trung bình không đổi.
     poster.png                    Poster Bài 09 (1536×1024, dùng cho xem trước khi chia sẻ)
+  goc-hai-vecto-khong-gian/
+    index.html                    Bài 12 — Hai máy bay không người lái đang bay về hai hướng khác nhau như thế nào? (Toán 12)
+                                  A(60; 20; 40), B(20; 60; 40); |OA| = |OB| = 20√14 ≈ 74,83 m;
+                                  cos α = 5/7 → α ≈ 44,4°; h = 80 m → α ≈ 32,2°;
+                                  góc 30° khi h ≈ 89,12 m.
+    poster.png                    Poster Bài 12 (1536×1024, dùng cho xem trước khi chia sẻ)
 ```
 
 Mỗi thí nghiệm là một file HTML độc lập: không cần Internet sau khi tải về,
