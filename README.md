@@ -31,6 +31,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   f(1,5) = 3,375 m < 3,5 m nên không lọt; rộng tối đa 2√2 ≈ 2,83 m;
                                   lệch phải 20 cm thì mép phải chỉ còn 3,055 m.
     poster.png                    Poster Bài 10 (1536×1024, dùng cho xem trước khi chia sẻ)
+  luc-cang-hai-day/
+    index.html                    Bài 13 — Tại sao dây treo càng căng ngang lại càng dễ đứt? (Toán 10)
+                                  Biển 120 N, hai dây đối xứng; góc 60°/30°/15°,
+                                  T = 69,3 / 120 / 231,8 N; góc nhỏ nhất 23,58°.
+    poster.png                    Poster Bài 13 (1800×1350, dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
   cap-so-nhan-30-ngay/
     index.html                    Bài 02 — Chọn thu nhập trong 30 ngày (Toán 11)
