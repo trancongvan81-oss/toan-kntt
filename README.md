@@ -41,6 +41,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   Quy tắc đếm với ràng buộc phụ thuộc; thêm rau hay thêm đồ uống
                                   tăng nhiều suất hơn; đếm biên và phần giao.
     poster.png                    Poster Bài 16 (dùng cho xem trước khi chia sẻ)
+  xac-suat-tro-choi-xuc-xac/
+    index.html                    Bài 19 — Có ba kết quả, liệu mỗi kết quả đều có xác suất 1/3? (Toán 10)
+                                  Hai xúc xắc, tổng nhỏ/lớn/bằng 7: 15/15/6; học sinh tự thiết kế
+                                  luật chia hòa công bằng 18/18, điều kiện cần đủ k = 3.
+    poster.png                    Poster Bài 19 (dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
   cap-so-nhan-30-ngay/
     index.html                    Bài 02 — Chọn thu nhập trong 30 ngày (Toán 11)
