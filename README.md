@@ -59,6 +59,12 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   A gián đoạn tại 5, B liên tục; đơn giá liên tục 6.000đ/km.
                                   Bản FIX1 (04/12/2026): marker đồ thị phân biệt được ở mọi trạng thái.
     poster.png                    Poster Bài 11 (1536×1024, dùng cho xem trước khi chia sẻ)
+  vong-du-quay-ham-so-luong-giac/
+    index.html                    Bài 14 — Tại sao độ cao của người ngồi trên vòng đu quay thay đổi theo quy luật? (Toán 11)
+                                  R = 12 m, tâm cao 16 m, một vòng 8 phút; h(t) = 16 + 12 sin(πt/4);
+                                  GTLN 28 m, GTNN 4 m, chu kì 8 phút. Học sinh tự xây dựng mô hình.
+                                  Bản FIX1 (07/12/2026): dự đoán sai không mở lời giải, bỏ ô chiều biến thiên.
+    poster.png                    Poster Bài 14 (dùng cho xem trước khi chia sẻ)
 12/
   hop/
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
