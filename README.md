@@ -36,6 +36,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   Biển 120 N, hai dây đối xứng; góc 60°/30°/15°,
                                   T = 69,3 / 120 / 231,8 N; góc nhỏ nhất 23,58°.
     poster.png                    Poster Bài 13 (1800×1350, dùng cho xem trước khi chia sẻ)
+  quy-tac-dem-thuc-don/
+    index.html                    Bài 16 — Thêm một lựa chọn, tại sao lại có thêm nhiều cách đến thế? (Toán 10)
+                                  Quy tắc đếm với ràng buộc phụ thuộc; thêm rau hay thêm đồ uống
+                                  tăng nhiều suất hơn; đếm biên và phần giao.
+    poster.png                    Poster Bài 16 (dùng cho xem trước khi chia sẻ)
 11/                               Thí nghiệm Toán 11
   cap-so-nhan-30-ngay/
     index.html                    Bài 02 — Chọn thu nhập trong 30 ngày (Toán 11)
@@ -65,6 +70,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   GTLN 28 m, GTNN 4 m, chu kì 8 phút. Học sinh tự xây dựng mô hình.
                                   Bản FIX1 (07/12/2026): dự đoán sai không mở lời giải, bỏ ô chiều biến thiên.
     poster.png                    Poster Bài 14 (dùng cho xem trước khi chia sẻ)
+  xac-suat-sao-luu-du-lieu/
+    index.html                    Bài 17 — Có hai bản sao dữ liệu, liệu đã thực sự an toàn hơn? (Toán 11)
+                                  Giữ nguyên xác suất biên, thay cấu trúc phụ thuộc:
+                                  độc lập so với lỗi chung trên cùng thiết bị.
+    poster.png                    Poster Bài 17 (dùng cho xem trước khi chia sẻ)
 12/
   hop/
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
@@ -89,6 +99,16 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   cos α = 5/7 → α ≈ 44,4°; h = 80 m → α ≈ 32,2°;
                                   góc 30° khi h ≈ 89,12 m.
     poster.png                    Poster Bài 12 (1536×1024, dùng cho xem trước khi chia sẻ)
+  khoang-cach-hai-tram-cap/
+    index.html                    Bài 15 — Bản đồ cho biết khoảng cách – liệu đã đủ? (Toán 12)
+                                  Khoảng cách hai trạm cáp trong không gian; bài toán ngược
+                                  và điều kiện khả thi của chiều dài cáp.
+    poster.png                    Poster Bài 15 (dùng cho xem trước khi chia sẻ)
+  dao-ham-toc-do-bien-thien/
+    index.html                    Bài 18 — Nhìn lượng nước, có biết nó đang thay đổi nhanh đến mức nào? (Toán 12)
+                                  Tốc độ trung bình và tốc độ tức thời; lượng nước vẫn tăng
+                                  nhưng tốc độ tăng giảm dần.
+    poster.png                    Poster Bài 18 (dùng cho xem trước khi chia sẻ)
 ```
 
 Mỗi thí nghiệm là một file HTML độc lập: không cần Internet sau khi tải về,
