@@ -80,6 +80,11 @@ index.html                        Trang chủ: đủ cả 3 khối 10 / 11 / 12
                                   Giữ nguyên xác suất biên, thay cấu trúc phụ thuộc:
                                   độc lập so với lỗi chung trên cùng thiết bị.
     poster.png                    Poster Bài 17 (dùng cho xem trước khi chia sẻ)
+  bo-tri-ghe-cap-so-cong/
+    index.html                    Bài 20 — Cùng 300 ghế, thay đổi giới hạn, thay đổi phương án? (Toán 11)
+                                  300 ghế, 15 hàng cấp số cộng; thay giới hạn hàng đầu/hàng cuối,
+                                  đếm phương án khả thi; tối đa hai phương án do ghế nguyên dương.
+    poster.png                    Poster Bài 20 (dùng cho xem trước khi chia sẻ)
 12/
   hop/
     index.html                    Bài 03 — Chiếc hộp không nắp (Toán 12)
